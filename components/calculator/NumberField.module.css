@@ -1,0 +1,80 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-charcoal);
+  line-height: 1.4;
+}
+
+.helper {
+  font-size: 12px;
+  color: var(--color-muted);
+  margin-bottom: 2px;
+  line-height: 1.4;
+}
+
+.inputRow {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-bg);
+  transition: border-color 120ms ease;
+}
+
+.inputRow:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 1px var(--color-primary);
+}
+
+.stepBtn {
+  width: 44px;
+  height: 48px;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--color-muted);
+  background: transparent;
+  transition: color 100ms ease, background 100ms ease;
+  flex-shrink: 0;
+}
+
+.stepBtn:hover {
+  color: var(--color-primary);
+  background: var(--color-off-white);
+}
+
+.stepBtn:active {
+  background: var(--color-light-grey);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  border: none;
+  outline: none;
+  padding: 0 4px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-ink);
+  background: transparent;
+}
+
+.input::placeholder {
+  color: var(--color-muted);
+  font-weight: 400;
+}
+
+/* Remove native number spinners just in case */
+.input::-webkit-outer-spin-button,
+.input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

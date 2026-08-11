@@ -1,0 +1,15 @@
+.main {
+  min-height: 100vh;
+}
+
+.calcSection {
+  padding: 24px 20px 80px;
+  background: var(--color-off-white);
+  border-top: 1px solid var(--color-border);
+}
+
+@media (min-width: 768px) {
+  .calcSection {
+    padding: 40px 24px 120px;
+  }
+}
